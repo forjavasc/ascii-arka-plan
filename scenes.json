@@ -1,0 +1,14 @@
+[
+  {"id": "tanri", "name": "Tanrı", "note": "Michelangelo, Adem’in Yaratılışı. Işık yüzle omuz arasında geziyor."},
+  {"id": "daniel", "name": "Daniel ve aslanlar", "note": "Briton Rivière, 1872. Aslanlar nefes alıyor, ışık üzerlerinde geziyor."},
+  {"id": "musashi", "name": "Musashi ve balina", "note": "Utagawa Kuniyoshi, 1847 civarı. Dalgalar kabarıyor, balina yükselip alçalıyor."},
+  {"id": "melek", "name": "Düşmüş Melek", "note": "Alexandre Cabanel, 1847. Öfkeyle bakıyor, nefes alıyor, saçları kımıldıyor."},
+  {"id": "firtina", "name": "Fırtınada gemi", "note": "Rembrandt, 1633. Tekne yalpalıyor, dalgalar kabarıyor, bulutlar akıyor."},
+  {"id": "gezgin", "name": "Sis denizindeki gezgin", "note": "Caspar David Friedrich, 1818 civarı. Önündeki sis yavaşça akıyor."},
+  {"id": "fatih", "name": "Fatih İstanbul yolunda", "note": "Fausto Zonaro. Fatih Sultan Mehmed ordusunun önünde, atı ilerliyor."},
+  {"id": "napolyon", "name": "Napolyon Alpler’de", "note": "Jacques-Louis David, 1801. Atı şahlanıyor, pelerini rüzgârda dalgalanıyor."},
+  {"id": "dante", "name": "Dante ve Vergilius", "note": "William-Adolphe Bouguereau, 1850. Cehennemin alevleri akıyor, iblis izliyor."},
+  {"id": "cennet", "name": "Kayıp Cennet", "note": "Gustave Doré, 1866. Melek ışığın içinden dünyaya düşüyor."},
+  {"id": "sehir", "name": "Gece şehri", "note": "Yağmur, neon tabelalar ve ıslak yolda yansımaları."},
+  {"id": "okyanus", "name": "Okyanus", "note": "Ay ışığı dalgaların üzerinde kırılıyor."}
+]
